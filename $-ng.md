@@ -41,7 +41,7 @@ Package                           Version
 @ngtools/webpack                  6.0.8
 @schematics/angular               0.6.8
 @schematics/update                0.6.8
-rxjs                              6.5.2
+rxjs                              6.0.0
 typescript                        2.7.2
 webpack                           4.8.3
 ```
