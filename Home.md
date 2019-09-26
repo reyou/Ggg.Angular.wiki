@@ -8,3 +8,13 @@ $ cd my-dream-app
 $ ng serve
 ```
 
+### ng is not recognized as an internal or external command
+
+* https://stackoverflow.com/a/58108230/929902
+
+![](https://i.imgur.com/R5Xyrob.png)
+
+### You are running version v8.16.0 of Node.js
+
+You are running version v8.16.0 of Node.js, which is not supported by Angular CLI 8.0+.
+The official Node.js version that is supported is 10.9 or greater.
