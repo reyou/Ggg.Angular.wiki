@@ -8,3 +8,18 @@ expect(result).toBe(0); // number, integer
 expect(greet(name)).toContain(name); // string
 expect(cities).toContain("bengaluru"); // array
 ```
+
+### before and after
+```
+  // runs before every test
+  beforeEach(() => {
+    // set up
+    cityService = new CityService();
+  });
+
+  // runs after every test
+  afterEach(() => {
+    // tear down
+    // perform clean up activity
+  });
+```
