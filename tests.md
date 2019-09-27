@@ -10,6 +10,8 @@ expect(greet(name)).toContain(name); // string
 expect(cities).toContain("bengaluru"); // array
 expect(component.error).not.toBeDefined(); // not
 expect(component.error).toBeDefined(); // defined
+expect(spy).toHaveBeenCalled(); // method called
+expect(spy).toHaveBeenCalledWith(id) // method called with parameters
 ```
 
 ### before and after
@@ -35,4 +37,11 @@ expect(component.error).toBeDefined(); // defined
     });
     // return
     spyOn(service, "getPersonList").and.returnValue(Observable.from([personList]));
+```
+
+### Observable
+```
+Observable.from([array]);
+Observable.empty();
+Observable.throw(error);
 ```
