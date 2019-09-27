@@ -23,3 +23,11 @@ expect(cities).toContain("bengaluru"); // array
     // perform clean up activity
   });
 ```
+
+### spy
+```
+    // spyOn: utility method provided by Jasmine
+    spyOn(service, "getProducts").and.callFake(() => {
+      return Observable.from([products]);
+    });
+```
