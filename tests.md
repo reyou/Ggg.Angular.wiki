@@ -33,4 +33,6 @@ expect(component.error).toBeDefined(); // defined
     spyOn(service, "getProducts").and.callFake(() => {
       return Observable.from([products]);
     });
+    // return
+    spyOn(service, "getPersonList").and.returnValue(Observable.from([personList]));
 ```
