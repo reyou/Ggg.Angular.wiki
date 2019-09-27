@@ -1,6 +1,7 @@
 ### command
 ```
 $ ng test
+$ ng test --code-coverage
 ```
 ### expect
 ```
