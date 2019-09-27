@@ -4,9 +4,12 @@ $ ng test
 ```
 ### expect
 ```
+expect(component.error.originalError).toEqual("server error"); // equal
 expect(result).toBe(0); // number, integer
 expect(greet(name)).toContain(name); // string
 expect(cities).toContain("bengaluru"); // array
+expect(component.error).not.toBeDefined(); // not
+expect(component.error).toBeDefined(); // defined
 ```
 
 ### before and after
