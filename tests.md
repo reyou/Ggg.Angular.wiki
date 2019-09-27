@@ -49,3 +49,6 @@ Observable.from([array]);
 Observable.empty();
 Observable.throw(error);
 ```
+
+### TestBed
+![](https://i.imgur.com/f9aDN1F.png)
