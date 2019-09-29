@@ -17,3 +17,10 @@ from the United States.
       {{ product.price | currency: "USD":"symbol":"2.2-2" }}
 </span>
 ```
+```
+<button
+*ngFor="let cat of categories"
+class="btn btn-outline-primary btn-block"
+[class.active]="cat == selectedCategory"
+(click)="changeCategory(cat)" >
+```
