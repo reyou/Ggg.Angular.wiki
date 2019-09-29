@@ -26,3 +26,17 @@ class="btn btn-outline-primary btn-block"
 ```
 ![](https://i.imgur.com/wReLGpa.png)
 ![](https://i.imgur.com/L9UF9W2.png)
+
+#### select
+```
+<select
+class="form-control"
+[value]="productsPerPage"
+(change)="changePageSize($event.target.value)"
+>
+<option value="3">3 per Page</option>
+<option value="4">4 per Page</option>
+<option value="6">6 per Page</option>
+<option value="8">8 per Page</option>
+</select>
+```
