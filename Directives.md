@@ -17,6 +17,7 @@ from the United States.
       {{ product.price | currency: "USD":"symbol":"2.2-2" }}
 </span>
 ```
+### button
 ```
 <button
 *ngFor="let cat of categories"
@@ -27,7 +28,7 @@ class="btn btn-outline-primary btn-block"
 ![](https://i.imgur.com/wReLGpa.png)
 ![](https://i.imgur.com/L9UF9W2.png)
 
-#### select
+### select
 ```
 <select
 class="form-control"
