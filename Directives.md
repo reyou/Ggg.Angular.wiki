@@ -24,4 +24,5 @@ class="btn btn-outline-primary btn-block"
 [class.active]="cat == selectedCategory"
 (click)="changeCategory(cat)" >
 ```
+![](https://i.imgur.com/wReLGpa.png)
 ![](https://i.imgur.com/L9UF9W2.png)
