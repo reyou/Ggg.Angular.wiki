@@ -4,6 +4,16 @@
       {{ categories.length }} Categories
 </div>
 ```
+Most of the elements control the layout and appearance of the content. The most important change is
+the addition of an Angular **data binding expression**.
 ```
 <div *ngFor="let product of products" class="card m-1 p-1 bg-light"></div>
+```
+The syntax for applying **pipes** can be a little awkward, but the expression in this binding tells Angular
+to format the price property of the current product using the currency pipe, with the currency conventions
+from the United States.
+```
+<span class="badge badge-pill badge-primary float-right">
+      {{ product.price | currency: "USD":"symbol":"2.2-2" }}
+</span>
 ```
