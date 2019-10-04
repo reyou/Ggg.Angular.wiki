@@ -25,20 +25,24 @@ which is important because it will be used by the root module. */
 export class StoreModule {}
 ```
 
-### imports 
+### imports (modules)
 makes the **exported declarations** of other modules **available in the current module**.
 Angular's `@NgModule()` `imports` and TypeScript `import` are entirely different concepts.
 
-### declarations 
+### declarations (components, directives, pipes)
+“declarations” is for things you’ll use in your **templates**: mainly **components** (~ views: the classes displaying data), but also directives and pipes.
+
 are to make directives (including components and pipes) from the current module **available** to other directives **in the current module**. Selectors of **directives, components or pipes** are only matched against the HTML if they are declared or imported. **Everything inside declarations knows each other**. 
 
 ### exports 
 makes the **components, directives, and pipes** **available** in modules **that add this module to imports**. exports can also be used to re-export modules such as CommonModule and FormsModule, which is often done in shared modules.
 
-### providers 
+### providers (services)
+“providers” is for **services** (~ models: the classes getting and handling data).
+
 are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
-### entryComponents 
+### entryComponents (components)
 registers components for offline compilation so that they can be used with ViewContainerRef.createComponent(). 
 Components used in router configurations are added implicitly.
 
