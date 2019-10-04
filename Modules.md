@@ -82,5 +82,9 @@ import { ReCaptcha2Directive } from './directives/re-captcha2.directive';
     TestamentComponent,
     FriendsListComponent,
     TravelConfirmComponent
+  ],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }
 ```
 ***
