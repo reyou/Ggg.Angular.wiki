@@ -38,7 +38,8 @@ are to make directives (including components and pipes) from the current module 
 makes the **components, directives, and pipes** **available** in modules **that add this module to imports**. exports can also be used to re-export modules such as CommonModule and FormsModule, which is often done in shared modules.
 
 ### providers (services)
-“providers” is for **services** (~ models: the classes getting and handling data).
+“providers” is for **services** (~ models: the classes getting and handling data). 
+Since **Angular 6**, services don’t need to be registered in a module anymore. The use of “providers” in a `NgModule` is now limited to overriding existing services.
 
 are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
