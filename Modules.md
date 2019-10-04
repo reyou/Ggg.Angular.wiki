@@ -112,5 +112,10 @@ The confusion starts with components and services not having the same scope / vi
 It means the **components you declared are only usable in the current module**. If you need to use them outside, in other modules, you’ll have to **export** them:
 
 ![](https://i.imgur.com/Rd7E6aX.png)
+
+Because given the difference of scope between components and services:
+
+* if the module is imported for components, you’ll need to import it in each module needing them,
+* if the module is imported for services, you’ll need to import it only once, in the first app module.
 ***
 
