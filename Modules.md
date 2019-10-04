@@ -1,3 +1,6 @@
+### intro
+This is like C# namespaces.
+
 ### example
 ```
 import { NgModule } from "@angular/core";
