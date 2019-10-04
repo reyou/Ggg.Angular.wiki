@@ -121,3 +121,94 @@ Because given the difference of scope between components and services:
 * if the module is imported for services, you’ll need to import it only once, in the first app module.
 ***
 
+### example
+* Title:	Introduction to NgModules – Components, Dependency Injection, and Testing « ng-book.com – blog
+  * Url:	https://blog.ng-book.com/introduction-to-ngmodules-components-dependency-injection-and-testing/
+
+```
+@Component({
+  selector: 'hello-world',
+  template: `<div>Hello world</div>`
+})
+class HelloWorld {
+}
+```
+We want the compiler to know that the following HTML should use our hello-world component (and that hello-world isn't some random invalid tag):
+
+```
+<div>
+  <hello-world></hello-world>
+</div>
+```
+
+```
+// app.ts
+ 
+@NgModule({
+  imports: [ BrowserModule ],
+  declarations: [ HelloWorld ],
+  bootstrap: [ HelloWorld ]
+})
+class HelloWorldAppModule {}
+ 
+platformBrowserDynamic().bootstrapModule(HelloWorldAppModule);
+```
+
+We want to use the HelloWorld component in this app. Here's a key thing to keep in mind: **Every component must be declared in some NgModule.** Here we put `HelloWorld` into the declarations of this `NgModule`.
+
+We say the HelloWorld component belongs to the HelloWorldAppModule - **every component can belong to only one `NgModule`**.
+
+You'll often **group multiple components together into one NgModule**, much like you might use a **namespace** in a language like Java.
+
+#### Component Visibility
+
+In order to use any component, the current `NgModule` **has to know about it**. For instance, say we wanted to use a user-greeting component in our hello-world component like this:
+
+```
+ <!-- hello-world template -->
+  <div>
+    <user-greeting></user-greeting> 
+    world
+  </div>
+```
+
+For any **component to use another component** **it must be accessible via the `NgModule` system**. There are two ways to make this happen:
+
+1. Either the user-greeting component is **part of the same NgModule** (e.g. HelloWorldAppModule) or
+1. The **HelloWorldAppModule imports the module** that the UserGreeting component is in.
+Let's say we want to go the second route. Here's the implementation of our UserGreeting component along with the UserGreetingModule:
+
+```
+@Component({
+  selector: 'user-greeting',
+  template: `<span>hello</span>`
+})
+class UserGreeting {
+}
+ 
+@NgModule({
+  declarations: [ UserGreeting ],
+  exports: [ UserGreeting ] // Think of exports as the list of public components for this NgModule.
+})
+export class UserGreetingModule {}
+ 
+```
+
+Notice here that we added a new key: exports. Think of exports as the list of public components for this NgModule. The implication here is that you can easily have **private components by simply not listing them in exports**.
+
+If you forget to put your component in both declarations and exports (and then try to use it in another module via imports) **it won't work**. In order to use a component in another module via imports you must put your component in both places (declarations - for private, exports - for public to outside).
+
+Now we can use this in our HelloWorld component by importing it into the HelloWorldAppModule like so:
+
+```
+// updated HelloWorldAppModule
+ 
+@NgModule({
+  declarations: [ HelloWorld ], // private
+  imports: [ BrowserModule, UserGreetingModule ], // <-- added
+  bootstrap: [ HelloWorld ], 
+})
+class HelloWorldAppModule {}
+```
+
+
