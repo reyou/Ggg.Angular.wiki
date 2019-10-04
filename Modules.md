@@ -23,7 +23,7 @@ export class StoreModule {}
 ```
 
 ### imports 
-makes the exported declarations of other modules available in the current module.
+makes the **exported declarations** of other modules available in the current module.
 Angular's `@NgModule()` `imports` and TypeScript `import` are entirely different concepts.
 
 ### declarations 
