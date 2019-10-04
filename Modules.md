@@ -1,5 +1,7 @@
 ### intro
-This is like C# namespaces.
+This is like C# namespaces. `NgModule` is a way to `organize your dependencies` for 
+1. the compiler and 
+2. dependency injection.
 
 ### example
 ```
