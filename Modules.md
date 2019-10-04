@@ -35,6 +35,10 @@ makes the **components, directives, and pipes** **available** in modules **that 
 ### providers 
 are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
+### entryComponents 
+registers components for offline compilation so that they can be used with ViewContainerRef.createComponent(). 
+Components used in router configurations are added implicitly.
+
 ***
 
 * **Modules** are imported 
