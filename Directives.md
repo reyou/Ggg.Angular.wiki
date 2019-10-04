@@ -29,6 +29,7 @@ from the United States.
 <button
 *ngFor="let cat of categories"
 class="btn btn-outline-primary btn-block"
+[disabled]="cart.itemCount == 0"
 [class.active]="cat == selectedCategory"
 (click)="changeCategory(cat)" >
 ```
