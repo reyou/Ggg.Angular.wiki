@@ -35,3 +35,11 @@ makes the **components, directives, and pipes** **available** in modules **that 
 ### providers 
 are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
+***
+
+* **Modules** are imported 
+* **Components** are declared
+* **Services** are provided
+
+![](https://i.imgur.com/pVJLvHr.png)
+
