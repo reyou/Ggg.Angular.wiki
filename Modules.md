@@ -1,4 +1,4 @@
-### intro
+### example
 ```
 import { NgModule } from "@angular/core";
 import { BrowserModule } from "@angular/platform-browser";
@@ -43,3 +43,44 @@ are to **make services and values known to DI** (dependency injection). They are
 
 ![](https://i.imgur.com/pVJLvHr.png)
 
+
+***
+### example
+```
+// Angular
+import { BrowserModule } from '@angular/platform-browser';
+import { NgModule } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+
+// Components
+import { AppComponent } from './app.component';
+import { OfflineHeaderComponent } from './offline/offline-header/offline-header.component';
+import { OnlineHeaderComponent } from './online/online-header/online-header.component';
+
+// Services
+import { RegisterService } from './services/register.service';
+
+// Directives
+import { ReCaptcha2Directive } from './directives/re-captcha2.directive';
+
+@NgModule({
+  declarations: [
+    OfflineHeaderComponent,,
+    OnlineHeaderComponent,
+    ReCaptcha2Directive,
+    AppComponent
+  ],
+  imports: [
+    BrowserModule,
+    FormsModule,
+  ],
+  providers: [
+    RegisterService,
+  ],
+  entryComponents: [
+    ChangePasswordComponent,
+    TestamentComponent,
+    FriendsListComponent,
+    TravelConfirmComponent
+```
+***
