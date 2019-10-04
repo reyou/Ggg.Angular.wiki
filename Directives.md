@@ -17,6 +17,13 @@ from the United States.
       {{ product.price | currency: "USD":"symbol":"2.2-2" }}
 </span>
 ```
+### span
+```
+<span *ngIf="cart.itemCount > 0">
+  {{ cart.itemCount }} item(s)
+  {{ cart.cartPrice | currency: "USD":"symbol":"2.2-2" }}
+</span>
+```
 ### button
 ```
 <button
