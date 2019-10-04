@@ -41,7 +41,7 @@ makes the **components, directives, and pipes** **available** in modules **that 
 “providers” is for **services** (~ models: the classes getting and handling data). 
 Since **Angular 6**, services don’t need to be registered in a module anymore. The use of “providers” in a `NgModule` is now limited to overriding existing services.
 
-are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
+Providers are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
 ### entryComponents (components)
 registers components for offline compilation so that they can be used with ViewContainerRef.createComponent(). 
@@ -100,3 +100,17 @@ import { ReCaptcha2Directive } from './directives/re-captcha2.directive';
 export class AppModule { }
 ```
 ***
+### NgModule and scopes / visibility
+* Title:	Understanding Angular modules (NgModule) and their scopes
+  * Url:	https://medium.com/@cyrilletuzi/understanding-angular-modules-ngmodule-and-their-scopes-81e4ed6f7407
+
+The confusion starts with components and services not having the same scope / visibility:
+
+* declarations / components are in local scope (private visibility),
+* providers / services are (generally) in global scope (public visibility).
+
+It means the **components you declared are only usable in the current module**. If you need to use them outside, in other modules, you’ll have to **export** them:
+
+![](https://i.imgur.com/Rd7E6aX.png)
+***
+
