@@ -3,6 +3,13 @@ This is like C# namespaces. `NgModule` is a way to `organize your dependencies` 
 1. the compiler and 
 2. dependency injection.
 
+### Modules hierarchy
+* Title:	Avoiding common confusions with modules in Angular - Angular In Depth
+  * Url:	https://blog.angularindepth.com/avoiding-common-confusions-with-modules-in-angular-ada070e6891f
+
+The biggest confusion regarding imported modules is that developers think they make a hierarchy. And it’s probably reasonable to assume that a module that imports other modules becomes the parent module for its imports. **However, that’s not what happens**. **All modules are merged during compilation phase**. And thus **there’s no hierarchical relationship between the module** that is imported and the module that imports.
+
+
 ### example
 ```
 import { NgModule } from "@angular/core";
