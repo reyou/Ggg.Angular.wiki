@@ -61,6 +61,8 @@ style="width:5em"
 ```
 
 ### form
+![](https://i.imgur.com/hXozInB.png)
+
 ```
 <form
   *ngIf="!orderSent"
@@ -83,4 +85,31 @@ style="width:5em"
       Please enter your name
   </span>
 </div>
+```
+```
+...
+<div class="text-center">
+    <button class="btn btn-secondary m-1" routerLink="/cart">Back</button>
+    <button class="btn btn-primary m-1" type="submit">Complete Order</button>
+  </div>
+</form>
+```
+
+**\SportsStore\src\app\store\checkout.component.ts**
+```
+export class CheckoutComponent {
+  orderSent: boolean = false;
+  submitted: boolean = false;
+  constructor(public repository: OrderRepository, public order: Order) {}
+  submitOrder(form: NgForm) {
+    this.submitted = true;
+    if (form.valid) {
+      this.repository.saveOrder(this.order).subscribe(order => {
+        this.order.clear();
+        this.orderSent = true;
+        this.submitted = false;
+      });
+    }
+  }
+}
 ```
