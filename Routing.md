@@ -61,6 +61,26 @@ export class StoreComponent {
   }
 ```
 
+**\SportsStore\src\app\store\store.module.ts**
+```
+import { RouterModule } from "@angular/router";
+```
+```
+@NgModule({
+  imports: [ModelModule, BrowserModule, FormsModule, RouterModule],
+  declarations: [
+    StoreComponent,
+    CounterDirective,
+    CartSummaryComponent,
+    CartDetailComponent,
+    CheckoutComponent
+  ],
+  exports: [StoreComponent, CartDetailComponent, CheckoutComponent]
+})
+export class StoreModule {}
+
+```
+
 **\SportsStore\src\app\store\cartSummary.component.html**
 ```
 <button
