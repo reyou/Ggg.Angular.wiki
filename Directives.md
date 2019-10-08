@@ -59,3 +59,14 @@ style="width:5em"
 [value]="line.quantity"
 (change)="cart.updateQuantity(line.product, $event.target.value)" />
 ```
+
+### form
+```
+<form
+  *ngIf="!orderSent"
+  #form="ngForm"
+  novalidate
+  (ngSubmit)="submitOrder(form)"
+  class="m-2"
+>
+```
