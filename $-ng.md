@@ -78,3 +78,69 @@ Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protrac
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
 
 ```
+
+***
+
+### $ ng serve
+```
+usage: ng serve <project> [options]
+options:
+  --aot 
+    Build using Ahead of Time compilation.
+  --base-href 
+    Base url for the application being built.
+  --browser-target 
+    Target to serve.
+  --common-chunk 
+    Use a separate bundle containing code used across multiple bundles.
+  --configuration (-c)
+    Specify the configuration to use.
+  --deploy-url 
+    URL where files will be deployed.
+  --disable-host-check 
+    Don't verify connected clients are part of allowed hosts.
+  --eval-source-map 
+    Output in-file eval sourcemaps.
+  --hmr 
+    Enable hot module replacement.
+  --hmr-warning 
+    Show a warning when the --hmr option is enabled.
+  --host 
+    Host to listen on.
+  --live-reload 
+    Whether to reload the page on change, using live-reload.
+  --open (-o)
+    Opens the url in default browser.
+  --optimization 
+    Defines the optimization level of the build.
+  --poll 
+    Enable and define the file watching poll time period in milliseconds.
+  --port 
+    Port to listen on.
+  --prod 
+    Flag to set configuration to "prod".
+  --progress 
+    Log progress to the console while building.
+  --proxy-config 
+    Proxy configuration file.
+  --public-host 
+    Specify the URL that the browser client will use.
+  --serve-path 
+    The pathname where the app will be served.
+  --serve-path-default-warning 
+    Show a warning when deploy-url/base-href use unsupported serve path values.
+  --source-map 
+    Output sourcemaps.
+  --ssl 
+    Serve using HTTPS.
+  --ssl-cert 
+    SSL certificate to use for serving HTTPS.
+  --ssl-key 
+    SSL key to use for serving HTTPS.
+  --vendor-chunk 
+    Use a separate bundle containing only vendor libraries.
+  --watch 
+    Rebuild on change.
+```
+
+
