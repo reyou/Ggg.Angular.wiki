@@ -20,7 +20,7 @@ Available Commands:
   doc Opens the official Angular API documentation for a given keyword.
 ```
 
-### $ng version
+### $ ng version
 ```
 Angular CLI: 6.0.8
 Node: 10.14.1
