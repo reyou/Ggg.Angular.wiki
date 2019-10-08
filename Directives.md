@@ -49,3 +49,13 @@ class="form-control"
 <option value="8">8 per Page</option>
 </select>
 ```
+
+### input/number
+```
+<input
+type="number"
+class="form-control-sm"
+style="width:5em"
+[value]="line.quantity"
+(change)="cart.updateQuantity(line.product, $event.target.value)" />
+```
