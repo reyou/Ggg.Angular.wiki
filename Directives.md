@@ -70,3 +70,17 @@ style="width:5em"
   class="m-2"
 >
 ```
+```
+<div class="form-group">
+  <label>Name</label>
+  <input
+    class="form-control"
+    #name="ngModel"
+    name="name"
+    [(ngModel)]="order.name"
+    required />
+  <span *ngIf="submitted && name.invalid" class="text-danger">
+      Please enter your name
+  </span>
+</div>
+```
