@@ -38,3 +38,34 @@ import { Component } from "@angular/core";
 })
 export class AppComponent {}
 ```
+
+**\SportsStore\src\app\store\store.component.ts**
+```
+import { Router } from "@angular/router";
+```
+```
+export class StoreComponent {
+  public selectedCategory = null;
+  public productsPerPage = 4;
+  public selectedPage = 1;
+  constructor(
+    private repository: ProductRepository,
+    private cart: Cart,
+    private router: Router
+  ) {}
+```
+```
+  addProductToCart(product: Product) {
+    this.cart.addLine(product);
+    this.router.navigateByUrl("/cart");
+  }
+```
+
+**\SportsStore\src\app\store\cartSummary.component.html**
+```
+<button
+    class="btn btn-sm bg-dark text-white"
+    [disabled]="cart.itemCount == 0"
+    routerLink="/cart"
+  >
+```
