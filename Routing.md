@@ -28,3 +28,13 @@ import { RouterModule } from "@angular/router";
 })
 export class AppModule {}
 ```
+
+**\SportsStore\src\app\app.component.ts**
+```
+import { Component } from "@angular/core";
+@Component({
+  selector: "app",
+  template: "<router-outlet></router-outlet>"
+})
+export class AppComponent {}
+```
