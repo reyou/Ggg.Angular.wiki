@@ -89,3 +89,18 @@ export class StoreModule {}
     routerLink="/cart"
   >
 ```
+
+***
+**\SportsStore\src\app\admin\admin.module.ts**
+
+```
+import { RouterModule } from "@angular/router";
+import { AuthComponent } from "./auth.component";
+import { AdminComponent } from "./admin.component";
+let routing = RouterModule.forChild([
+  { path: "auth", component: AuthComponent },
+  { path: "main", component: AdminComponent },
+  { path: "**", redirectTo: "auth" }
+]);
+
+```
