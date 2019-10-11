@@ -26,6 +26,11 @@ from the United States.
 ```
 ### button
 ```
+<button
+class="btn btn-sm btn-warning" 
+[routerLink]="['/admin/main/products/edit', p.id]">
+```
+```
 <button class="btn btn-outline-info btn-block"
 routerLink="/admin/main/orders"
 routerLinkActive="active">
