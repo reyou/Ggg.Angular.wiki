@@ -4,6 +4,11 @@
       {{ categories.length }} Categories
 </div>
 ```
+```
+<div class="bg-primary p-2 text-white" 
+[class.bg-warning]="editing"
+[class.text-dark]="editing">
+```
 Most of the elements control the layout and appearance of the content. The most important change is
 the addition of an Angular **data binding expression**.
 ```
