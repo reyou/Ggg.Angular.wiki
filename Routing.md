@@ -97,10 +97,24 @@ export class StoreModule {}
 import { RouterModule } from "@angular/router";
 import { AuthComponent } from "./auth.component";
 import { AdminComponent } from "./admin.component";
+/* The RouterModule.forChild method is used to define the 
+routing configuration for the feature module, which is then included 
+in the module’s imports property. */
 let routing = RouterModule.forChild([
   { path: "auth", component: AuthComponent },
-  { path: "main", component: AdminComponent },
+  {
+    path: "main",
+    component: AdminComponent,
+    canActivate: [AuthGuard],
+    children: [
+      { path: "products/:mode/:id", component: ProductEditorComponent },
+      { path: "products/:mode", component: ProductEditorComponent },
+      { path: "products", component: ProductTableComponent },
+      { path: "orders", component: OrderTableComponent },
+      { path: "**", redirectTo: "products" }
+    ]
+  },
+  { path: "main", component: AdminComponent, canActivate: [AuthGuard] },
   { path: "**", redirectTo: "auth" }
 ]);
-
 ```
