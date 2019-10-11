@@ -26,6 +26,11 @@ from the United States.
 ```
 ### button
 ```
+<button class="btn btn-outline-info btn-block"
+routerLink="/admin/main/orders"
+routerLinkActive="active">
+```
+```
 <button
 *ngFor="let cat of categories"
 class="btn btn-outline-primary btn-block"
