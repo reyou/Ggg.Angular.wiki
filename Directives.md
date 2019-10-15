@@ -44,7 +44,7 @@ routerLinkActive="active">
 <button
 *ngFor="let cat of categories"
 class="btn btn-outline-primary btn-block"
-[disabled]="cart.itemCount == 0"
+[disabled]="cart.lines.length == 0 && connected"
 [class.active]="cat == selectedCategory"
 (click)="changeCategory(cat)" >
 ```
