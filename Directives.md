@@ -1,3 +1,13 @@
+### The Angular Class Bindings
+`<div [class]="expr"></div>` This binding evaluates the expression and uses the result to
+replace any existing class memberships.
+
+`<div [class.myClass]="expr"></div>` This binding evaluates the expression and uses the result to set
+the element’s membership of myClass.
+
+`<div [ngClass]="map"></div>` This binding sets class membership of multiple classes using
+the data in a map object.
+
 ### The Angular Brackets
 `[target]="expr"` The square brackets indicate a one-way data binding where data flows from the
 expression to the target. The different forms of this type of binding are the topic of
