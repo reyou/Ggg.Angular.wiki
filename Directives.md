@@ -1,3 +1,18 @@
+### The Angular Property Bindings
+`[property]` This is the standard property binding, which is used to set a property on the JavaScript
+object that represents the host element in the Document Object Model (DOM), as
+described in the “Using the Standard Property and Attribute Bindings” section.
+
+`[attr.name]` This is the attribute binding, which is used to set the value of attributes on the host
+HTML element for which there are no DOM properties, as described in the “Using the
+Attribute Binding” section.
+
+`[class.name]` This is the special class property binding, which is used to configure class membership
+of the host element, as described in the “Using the Class Bindings” section.
+
+`[style.name]` This is the special style property binding, which is used to configure style settings of the
+host element, as described in the “Using the Style Bindings” section.
+
 ### The Basic Built-in Angular Directives
 `ngClass` This directive is used to assign host elements to classes, as
 described in the “Setting Classes and Styles” section.
