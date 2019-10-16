@@ -37,6 +37,8 @@ The second product is {{ model.getProduct(2).name }}
 `<div [ngClass]="map"></div>` This binding sets class membership of multiple classes using
 the data in a map object.
 
+![](https://i.imgur.com/ILDEbfj.png)
+
 ### The Angular Brackets
 `[target]="expr"` The square brackets indicate a one-way data binding where data flows from the
 expression to the target. The different forms of this type of binding are the topic of
