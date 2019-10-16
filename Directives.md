@@ -1,3 +1,22 @@
+### The Basic Built-in Angular Directives
+`ngClass` This directive is used to assign host elements to classes, as
+described in the “Setting Classes and Styles” section.
+
+`ngStyle` This directive is used to set individual styles, as described in
+the “Setting Classes and Styles” section.
+
+`ngIf` This directive is used to insert content in the HTML document
+when its expression evaluates as true.
+
+`ngFor` This directive inserts the same content into the HTML
+document for each item in a data source.
+
+`ngSwitch ngSwitchCase ngSwitchDefault` These directives are used to choose between blocks of content
+to insert into the HTML document based on the value of the
+expression.
+
+`ngTemplateOutlet` This directive is used to repeat a block of content.
+
 ### intro
 ```
 <div class="col-3 bg-info p-2 text-white">
