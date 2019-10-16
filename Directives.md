@@ -1,9 +1,38 @@
 ### The Angular Class Bindings
 `<div [class]="expr"></div>` This binding evaluates the expression and uses the result to
 replace any existing class memberships.
+```
+<div class="text-white m-2">
+  <div [class]="getClasses(1)">
+    The first product is {{ model.getProduct(1).name }}.
+  </div>
+  <div [class]="getClasses(2)">
+    The second product is {{ model.getProduct(2).name }}
+  </div>
+</div>
+```
+![](https://i.imgur.com/0Wlqccl.png)
+
+***
 
 `<div [class.myClass]="expr"></div>` This binding evaluates the expression and uses the result to set
 the element’s membership of myClass.
+```
+<div [class]="getClasses(1)">
+The first product is {{ model.getProduct(1).name }}.
+</div>
+
+<div
+class="p-2"
+[class.bg-success]="model.getProduct(2).price < 50"
+[class.bg-info]="model.getProduct(2).price >= 50"
+>
+The second product is {{ model.getProduct(2).name }}
+</div>
+```
+![](https://i.imgur.com/0Wlqccl.png)
+
+***
 
 `<div [ngClass]="map"></div>` This binding sets class membership of multiple classes using
 the data in a map object.
