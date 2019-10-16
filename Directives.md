@@ -5,6 +5,12 @@ this chapter.
 
 `{{expression}}` This is the string interpolation binding, which is described in the “Using the
 String Interpolation Binding” section.
+```
+<div [ngClass]="'text-white m-2 p-2 ' + getClasses()">
+  Name: {{ model.getProduct(1)?.name || "None" }}
+</div>
+```
+![](https://i.imgur.com/dIrK2nA.png)
 
 `(target) ="expr"` The round brackets indicate a one-way binding where the data flows from the
 target to the destination specified by the expression. This is the binding used to
@@ -32,6 +38,23 @@ described in the “Using the Standard Property and Attribute Bindings” sectio
 `[attr.name]` This is the attribute binding, which is used to set the value of attributes on the host
 HTML element for which there are no DOM properties, as described in the “Using the
 Attribute Binding” section.
+```
+<table class="table table-sm table-bordered table-striped mt-2">
+  <tr>
+    <th>1</th>
+    <th>2</th>
+    <th>3</th>
+    <th>4</th>
+    <th>5</th>
+  </tr>
+  <tr>
+    <td [attr.colspan]="model.getProducts().length">
+      {{ model.getProduct(1)?.name || "None" }}
+    </td>
+  </tr>
+</table>
+```
+![](https://i.imgur.com/MviwXFA.png)
 
 `[class.name]` This is the special class property binding, which is used to configure class membership
 of the host element, as described in the “Using the Class Bindings” section.
