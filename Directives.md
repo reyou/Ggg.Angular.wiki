@@ -18,6 +18,16 @@ destination specified by the expression.
 `[property]` This is the standard property binding, which is used to set a property on the JavaScript
 object that represents the host element in the Document Object Model (DOM), as
 described in the “Using the Standard Property and Attribute Bindings” section.
+```
+<input class="form-control" [value]="model.getProduct(1)?.name || 'None'" />
+```
+```
+<div
+  [ngClass]="'text-white m-2 p-2 ' + getClasses()"
+  [textContent]="'Name: ' + (model.getProduct(1)?.name || 'None')"
+></div>
+```
+![](https://i.imgur.com/dIrK2nA.png)
 
 `[attr.name]` This is the attribute binding, which is used to set the value of attributes on the host
 HTML element for which there are no DOM properties, as described in the “Using the
