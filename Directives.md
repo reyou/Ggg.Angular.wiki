@@ -16,6 +16,14 @@ host element, as described in the “Using the Style Bindings” section.
 ### The Basic Built-in Angular Directives
 `ngClass` This directive is used to assign host elements to classes, as
 described in the “Setting Classes and Styles” section.
+```
+<div [ngClass]="getClasses()">
+  Hello, World.
+</div>
+<div [ngClass]="'text-white m-2 p-2 ' + getClasses()">
+  Hello, World.
+</div>
+```
 
 `ngStyle` This directive is used to set individual styles, as described in
 the “Setting Classes and Styles” section.
