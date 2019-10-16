@@ -1,3 +1,19 @@
+### The Angular Brackets
+`[target]="expr"` The square brackets indicate a one-way data binding where data flows from the
+expression to the target. The different forms of this type of binding are the topic of
+this chapter.
+
+`{{expression}}` This is the string interpolation binding, which is described in the “Using the
+String Interpolation Binding” section.
+
+`(target) ="expr"` The round brackets indicate a one-way binding where the data flows from the
+target to the destination specified by the expression. This is the binding used to
+handle events.
+
+`[(target)] ="expr"` This combination of brackets—known as the banana-in-a-box—indicates a
+two-way binding, where data flows in both directions between the target and the
+destination specified by the expression.
+
 ### The Angular Property Bindings
 `[property]` This is the standard property binding, which is used to set a property on the JavaScript
 object that represents the host element in the Document Object Model (DOM), as
