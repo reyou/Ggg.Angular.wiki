@@ -27,6 +27,12 @@ The ngFor directive is used to generate the same set of elements for each object
 the directive name indicates that this is a micro-template directive, as described in the “Understanding Micro-Template
 Directives” sidebar.
 
+#### The ngFor Local Template Values
+`index`, `odd`, `even`, `first`, `last`.
+
+![](https://i.imgur.com/XiQgYBj.png)
+![](https://i.imgur.com/ZRuUUBn.png)
+
 ***
 ```
 <ng-template
