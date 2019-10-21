@@ -31,16 +31,24 @@ Directives” sidebar.
 `index`, `odd`, `even`, `first`, `last`.
 
 ![](https://i.imgur.com/XiQgYBj.png)
+
 ![](https://i.imgur.com/ZRuUUBn.png)
 
+##### trackBy (ngFor expression)
+![](https://i.imgur.com/0n1sbyG.png)
+
 ***
+#### ngTemplateOutlet
 ```
 <ng-template
 [ngTemplateOutlet]="myTempl">
 </ngtemplate>
 ```
-The ngTemplateOutlet directive is used to repeat a block of
-content in a template.
+The ngTemplateOutlet directive is used to repeat a block of content in a template.
+
+###### Example
+
+![](https://i.imgur.com/fQcpK3w.png)
 
 ***
 ```
