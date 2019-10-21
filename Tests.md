@@ -60,6 +60,7 @@ template use specific array indexes to display data, and now that an object has 
 model, the bindings will be updated to display new values.
 
 ![](https://i.imgur.com/l6pFuja.png)
+![](https://i.imgur.com/LkZdX4h.png)
 ![](https://i.imgur.com/e4AVXio.png)
 
 ***
