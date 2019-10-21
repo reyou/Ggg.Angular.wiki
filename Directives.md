@@ -1,3 +1,55 @@
+### The Built-in Directives
+```
+<div *ngIf="expr"></div> 
+```
+The ngIf directive is used to include an element and its content in the HTML document if the expression evaluates
+as true. The asterisk before the directive name indicates that this is a micro-template directive, as described in the
+“Understanding Micro-Template Directives” sidebar.
+
+***
+````
+<div [ngSwitch]="expr">
+<span *ngSwitchCase="expr"></span>
+<span *ngSwitchDefault></span>
+</div>
+````
+The ngSwitch directive is used to choose between multiple elements to include in the HTML document based on the
+result of an expression, which is then compared to the result of the individual expressions defined using ngSwitchCase
+directives. If none of the `ngSwitchCase` values matches, then the element to which the ngSwitchDefault directive has been
+applied will be used. The asterisks before the `ngSwitchCase` and `ngSwitchDefault` directives indicate they are micro-
+template directives, as described in the “Understanding Micro-Template Directives” sidebar.
+
+***
+```
+<div *ngFor="#item of expr"></div>
+```
+The ngFor directive is used to generate the same set of elements for each object in an array. The asterisk before
+the directive name indicates that this is a micro-template directive, as described in the “Understanding Micro-Template
+Directives” sidebar.
+
+***
+```
+<ng-template
+[ngTemplateOutlet]="myTempl">
+</ngtemplate>
+```
+The ngTemplateOutlet directive is used to repeat a block of
+content in a template.
+
+***
+```
+<div ngClass="expr"></div>
+```
+The ngClass directive is used to manage class membership.
+
+***
+
+```
+<div ngStyle="expr"></div>
+``` 
+The ngStyle directive is used to manage styles applied directly to elements (as opposed to applying styles through classes).
+
+
 ### The Angular Style Bindings
 ![](https://i.imgur.com/Gqh5gHu.png)
 ```
