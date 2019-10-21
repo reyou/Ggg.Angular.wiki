@@ -1,4 +1,5 @@
 ### The Angular Style Bindings
+![](https://i.imgur.com/Gqh5gHu.png)
 ```
 <div [style.myStyle]="expr"></div> 
 ```
@@ -21,6 +22,9 @@ for the style value to be specified as part of the target.
 ```
 This binding sets multiple style properties using the
 data in a map object.
+
+**Example**:
+![](https://i.imgur.com/Z8KULqn.png)
 
 ***
 
