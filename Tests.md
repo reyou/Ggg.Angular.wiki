@@ -58,6 +58,8 @@ The tick method starts the **Angular change detection process**, where Angular l
 application and the expressions in the data binding and processes any changes. The data bindings in the
 template use specific array indexes to display data, and now that an object has been removed from the
 model, the bindings will be updated to display new values.
+
+![](https://i.imgur.com/l6pFuja.png)
 ![](https://i.imgur.com/e4AVXio.png)
 
 ***
