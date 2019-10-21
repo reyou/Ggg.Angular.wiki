@@ -1,3 +1,29 @@
+### The Angular Style Bindings
+```
+<div [style.myStyle]="expr"></div> 
+```
+This is the standard property binding, which is
+used to set a single style property to the result of the
+expression.
+
+***
+
+```
+<div [style.myStyle.units]="expr"></div> 
+```
+This is the special style binding, which allows the units
+for the style value to be specified as part of the target.
+
+***
+
+```
+<div [ngStyle]="map"></div> 
+```
+This binding sets multiple style properties using the
+data in a map object.
+
+***
+
 ### The Angular Class Bindings
 `<div [class]="expr"></div>` This binding evaluates the expression and uses the result to
 replace any existing class memberships.
