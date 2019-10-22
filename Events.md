@@ -17,6 +17,14 @@ expressed as milliseconds since January 1, 1970.
 [class.bg-info]="product.value == item.name">
 ```
 ```
+<tr [ngClass]="getRowClass(row)"
+  #transaction
+  (click)="lock(row, $event)"
+  [model]="row"
+  ngFor="let row of rows; trackBy:rowIdentity">
+</tr>
+```
+```
 <td (mouseover)="selectedProduct = item.name">{{ i + 1 }}</td>
 ```
 ```
