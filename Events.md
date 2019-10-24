@@ -82,12 +82,46 @@ must match.
     </button>
   </form>
 ```
+### The Angular Form Validation Classes
+###### ng-untouched / ng-touched 
+An element is assigned to the `ng-untouched` class **if it has not been visited** by
+the user, which is typically done by **tabbing through the form fields**. Once the
+user has visited an element, it is added to the `ng-touched class`.
 
+###### ng-pristine / ng-dirty 
+An element is assigned to the `ng-pristine` class **if its contents have not been
+changed** by the user and to the `ng-dirty` class otherwise. **Once the contents
+have been edited**, an element remains in the `ng-dirty` class, even if the user
+then returns to the previous contents.
 
+###### ng-valid / ng-invalid 
+An element is assigned to the `ng-valid` class **if its contents meet the
+criteria defined by the validation rules** that have been applied to it and to the
+`ng-invalid` class otherwise.
 
+![](https://i.imgur.com/EZTALe8.png)
 
+### The Validation Object Properties
 
+**path** This property returns the name of the element.
+**valid** This property returns true if the element’s contents are valid and false otherwise.
+**invalid** This property returns true if the element’s contents are invalid and false otherwise.
+**pristine** This property returns true if the element’s contents have not been changed.
+**dirty** This property returns true if the element’s contents have been changed.
+**touched** This property returns true if the user has visited the element.
+**untouched** This property returns true if the user has not visited the element.
+**errors** This property returns an object whose properties correspond to each attribute for which
+there is a validation error.
+**value** This property returns the value of the element, which is used when defining custom
+validation rules, as described in the “Creating Custom Form Validators” section.
 
-
-
-
+### The Angular Form Validation Error Description Properties
+**required** This property returns true if the required attribute has been applied
+to the input element. This is not especially useful because this can be
+deduced from the fact that the required property exists.
+**minlength.requiredLength** This property returns the number of characters required to satisfy the
+minlength attribute.
+**minlength.actualLength** This property returns the number of characters entered by the user.
+**pattern.requiredPattern** This property returns the regular expression that has been specified using
+the pattern attribute.
+**pattern.actualValue** This property returns the contents of the element.
