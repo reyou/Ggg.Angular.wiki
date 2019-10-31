@@ -1,3 +1,25 @@
+### The Directive Lifecycle Hook Methods
+#### ngOnInit 
+This method is called after Angular has set the initial value for all the input
+properties that the directive has declared.
+#### ngOnChanges 
+This method is called when the value of an input property has changed and
+also just before the ngOnInit method is called.
+#### ngDoCheck 
+This method is called when Angular runs its change detection process so
+that directives have an opportunity to update any state that isn’t directly
+associated with an input property.
+#### ngAfterContentInit 
+This method is called when the directive’s content has been initialized. See
+the “Receiving Query Change Notifications” section in Chapter 16 for an
+example that uses this method.
+#### ngAfterContentChecked 
+This method is called after the directive’s content has been inspected as
+part of the change detection process.
+#### ngOnDestroy 
+This method is called immediately before Angular destroys a directive.
+
+
 ### The Built-in Directives
 ```
 <div *ngIf="expr"></div> 
