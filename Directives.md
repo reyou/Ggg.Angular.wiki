@@ -10,9 +10,7 @@ This method is called when Angular runs its change detection process so
 that directives have an opportunity to update any state that isn’t directly
 associated with an input property.
 #### ngAfterContentInit 
-This method is called when the directive’s content has been initialized. See
-the “Receiving Query Change Notifications” section in Chapter 16 for an
-example that uses this method.
+This method is called when the directive’s content has been initialized. 
 #### ngAfterContentChecked 
 This method is called after the directive’s content has been inspected as
 part of the change detection process.
