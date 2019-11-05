@@ -50,3 +50,6 @@ export class StoreComponent {
 }
 
 ```
+
+### Using Output Properties to Coordinate Between Components
+![](https://i.imgur.com/TH2BRw2.png)
