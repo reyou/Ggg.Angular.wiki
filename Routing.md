@@ -118,3 +118,15 @@ let routing = RouterModule.forChild([
   { path: "**", redirectTo: "auth" }
 ]);
 ```
+
+***
+### Example
+* Title:	Angular 8 - JWT Authentication Example & Tutorial | Jason Watmore's Blog
+  * Url:	https://jasonwatmore.com/post/2019/06/22/angular-8-jwt-authentication-example-tutorial
+
+**\angular-8-jwt-authentication-example\src\app\app.module.ts**
+![](https://i.imgur.com/7i2on3d.png)
+
+**\angular-8-jwt-authentication-example\src\app\app.routing.ts**
+![](https://i.imgur.com/ttyqYsw.png)
+
