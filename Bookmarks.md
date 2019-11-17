@@ -1,0 +1,5 @@
+### Paths
+* D:\Git\Ggg.Github\Ggg.Angular
+* C:\Users\dj_re\Dropbox\Ggg\Ggg.Angular\books\reading\Pro Angular 6, 3rd Edition
+  * D:\Git\Ggg.Github\Ggg.Angular\apps\apps-books\Pro-Angular-6-3rd-Edition
+
