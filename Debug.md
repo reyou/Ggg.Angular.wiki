@@ -1,3 +1,6 @@
+### vscode-recipes/Angular-CLI at master · microsoft/vscode-recipes
+Url:	https://github.com/microsoft/vscode-recipes/tree/master/Angular-CLI
+
 ### Debugging Angular CLI Applications in Visual Studio Code ― Scotch.io
   * Url:	https://scotch.io/tutorials/debugging-angular-cli-applications-in-visual-studio-code
 
