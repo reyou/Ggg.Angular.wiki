@@ -7,6 +7,9 @@
 ### Title:	Overview • Angular
   * Url:	https://codecraft.tv/courses/angular/quickstart/overview/
 
+### Title:	Angular-intro1 - CodeSandbox
+  * Url:	https://codesandbox.io/s/angular-intro1-s40w0
+
 ### Title:	angular-intro1 - StackBlitz
   * Url:	https://stackblitz.com/edit/angular-intro1
 
