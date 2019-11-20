@@ -7,6 +7,9 @@
 ### Title:	Overview • Angular
   * Url:	https://codecraft.tv/courses/angular/quickstart/overview/
 
+### Title:	angular-intro1 - StackBlitz
+  * Url:	https://stackblitz.com/edit/angular-intro1
+
 ### Title:	Plunker - Angular - Starter
   * Url:	https://next.plnkr.co/edit/OwBDrA2dXp3WTk8q?preview
 
