@@ -4,5 +4,8 @@
 * C:\Users\dj_re\Dropbox\Ggg\Ggg.Angular\books\reading\Pro Angular 6, 3rd Edition
   * D:\Git\Ggg.Github\Ggg.Angular\apps\apps-books\Pro-Angular-6-3rd-Edition
 
+### Title:	Overview • Angular
+  * Url:	https://codecraft.tv/courses/angular/quickstart/overview/
+
 ### Title:	Plunker - Angular - Starter
   * Url:	https://next.plnkr.co/edit/OwBDrA2dXp3WTk8q?preview
