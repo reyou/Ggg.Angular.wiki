@@ -9,3 +9,7 @@
 
 ### Title:	Plunker - Angular - Starter
   * Url:	https://next.plnkr.co/edit/OwBDrA2dXp3WTk8q?preview
+
+### Title:	Plunker - Jasmine - Intro1
+  * Url:	https://next.plnkr.co/edit/dpTHObSu2MaZRQSP
+
