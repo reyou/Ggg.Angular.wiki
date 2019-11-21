@@ -20,3 +20,9 @@ The official Node.js version that is supported is 10.9 or greater.
 
 * Title:	Download | Node.js
 * Url:	https://nodejs.org/en/download/
+
+### The Date Pipe Format Symbols
+![](https://i.imgur.com/ODy2Hrl.png)
+
+***
+
