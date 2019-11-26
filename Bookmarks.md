@@ -19,3 +19,6 @@
 ### Title:	Plunker - Jasmine - Intro1
   * Url:	https://next.plnkr.co/edit/dpTHObSu2MaZRQSP
 
+### Title:	Editor.md - Open source online Markdown editor.
+  * Url:	https://pandao.github.io/editor.md/en.html
+
