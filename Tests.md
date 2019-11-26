@@ -71,3 +71,48 @@ model, the bindings will be updated to display new values.
   * Url:	https://codecraft.tv/courses/angular/unit-testing/overview/
 
 ![](https://i.imgur.com/xUqraXB.jpg)
+
+### Component injector test with Jasmine
+* Title:	Angular Test Bed • Angular
+  * Url:	https://codecraft.tv/courses/angular/unit-testing/angular-test-bed/
+
+```
+describe('User Settings Component', () => {
+const httpClientMock = jasmine.createSpy('UserHttpClient');
+const validationServiceMock = jasmine.createSpy('UserValidationService');
+
+	beforeEach(() => {
+		TestBed.configureTestingModule(
+      {
+        providers: [
+          { provide: UserHttpClient, useValue: httpClientMock }
+        ]
+      }
+    ).compileComponents();
+    TestBed.overrideComponent(UserSettingsComponent, {
+      set: {
+        providers: [
+          { provide: UserValidationService, useValue: validationServiceMock }
+        ]
+      }
+    });
+
+    fixture = TestBed.createComponent(UserSettingsComponent);
+	const httpMock = fixture.debugElement.injector.get(UserHttpClient);
+	httpMock.baseUrl = 'http://localhost:8000';
+	component = fixture.componentInstance;
+  	});
+
+it('should get the user', async(()=> {
+const validationMock = fixture.debugElement.injector.get(UserValidationService);
+validationMock.validate = jasmine.createSpy("validate").and.returnValue(of(true));
+// click button here
+fixture.autoDetectChanges();
+fixture.whenStable().then(() => {	
+	expect(validationMock.validate).toHaveBeenCalledWith(
+	user
+	);
+});
+}))
+}
+```
