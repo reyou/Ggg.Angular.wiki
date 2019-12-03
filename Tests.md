@@ -123,3 +123,8 @@ fixture.whenStable().then(() => {
 ![](https://i.imgur.com/IOMcL2n.png)
 ![](https://i.imgur.com/0rG5Fgm.png)
 ![](https://i.imgur.com/GJUMaUR.png)
+
+### Title:	angular - Testing error case with observables in services - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/39960146/testing-error-case-with-observables-in-services
+
+![](https://i.imgur.com/5XmVX7u.png)
