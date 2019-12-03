@@ -2,6 +2,9 @@
   * Url:	https://angular.io/guide/pipes
 
 ### Example
+
+The `PaDiscountPipe` class is a pipe that receives a price and generates a result by calling the `DiscountService.applyDiscount` method, where the service is received through the constructor. The `pure property in the @Pipe decorator` is **false**, which means that **the pipe will be asked to update its result when the value stored by the DiscountService changes**, which won’t be recognized by the Angular change-detection process.
+
 ![](https://i.imgur.com/RiasBzi.png)
 
 Title:	The essential difference between pure and impure pipes in Angular and why that matters - INDEPTH  
