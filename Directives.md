@@ -390,6 +390,6 @@ When Angular invokes the `ngDoCheck` method, the directive uses the key-value pa
 The directive also implements the `ngOnChanges` method so that it can respond to changes in the value of the input property. For both types of update, the `updateValue` method is called, which calculates the discounted price and assigns it to the `discountAmount` property.
 
 ![](https://i.imgur.com/hSXbN7j.png)
-
-
+![](https://i.imgur.com/r4tYQwY.png)
+![](https://i.imgur.com/S2m48lY.png)
 
