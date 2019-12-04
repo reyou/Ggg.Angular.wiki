@@ -63,6 +63,8 @@ Since **Angular 6**, services don’t need to be registered in a module anymore.
 
 Providers are to **make services and values known to DI** (dependency injection). They are added to the **root scope** and they are injected to other services or directives that have them as dependency.
 
+![](https://i.imgur.com/YQ6Ef2I.png)
+
 ### entryComponents (components)
 registers components for offline compilation so that they can be used with ViewContainerRef.createComponent(). 
 Components used in router configurations are added implicitly.
