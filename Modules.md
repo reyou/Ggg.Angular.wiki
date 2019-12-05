@@ -72,6 +72,9 @@ Providers are to **make services and values known to DI** (dependency injection)
 #### Resolving a Dependency with Multiple Objects
 ![](https://i.imgur.com/83bCljX.png)
 
+#### Using the Value Provider
+![](https://i.imgur.com/ktOjwrq.png)
+
 ### entryComponents (components)
 registers components for offline compilation so that they can be used with ViewContainerRef.createComponent(). 
 Components used in router configurations are added implicitly.
