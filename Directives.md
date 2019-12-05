@@ -393,3 +393,5 @@ The directive also implements the `ngOnChanges` method so that it can respond to
 ![](https://i.imgur.com/r4tYQwY.png)
 ![](https://i.imgur.com/S2m48lY.png)
 
+### Example directive and ng-content
+![](https://i.imgur.com/ky47Y5D.png)
