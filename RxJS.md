@@ -17,3 +17,8 @@ newObs.subscribe((x: any) => {
   addItem(x);
 });
 ```
+### Title:	javascript - How can I `await` on an Rx Observable? - Stack Overflow
+  * Url:	https://stackoverflow.com/questions/34190375/how-can-i-await-on-an-rx-observable
+```
+
+```
