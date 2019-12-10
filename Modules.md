@@ -58,6 +58,7 @@ For example following is a custom component, can be used in another component.
 makes the **components, directives, and pipes** **available** in modules **that add this module to imports**. exports can also be used to re-export modules such as CommonModule and FormsModule, which is often done in shared modules.
 
 **Understanding the Exports**: For a module that contains directives and pipes intended for use elsewhere in the application, **the exports property is the most important** in the `@NgModule` decorator because it defines the set of directives, components, and pipes that the module provides for use when it is imported elsewhere in the application. The exports property can contain individual classes and module types, although both must already be listed in the declarations or imports property. When the module is imported, the types listed behave as though they had been added to the importing module’s declarations property.
+
 ![](https://i.imgur.com/x3WXSuf.png)
 
 ### providers (services)
