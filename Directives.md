@@ -10,6 +10,8 @@ A callback method that performs change-detection, invoked after the default chan
 
 This method is called when Angular runs its change detection process so that directives have an opportunity to update any state that isn’t directly associated with an input property.
 
+**The problem with this code** is that the `ngDoCheck` method will be called **whenever Angular detects any kind of change in the application**. It doesn’t matter what happens or where it happens: Angular is going to have to call the `ngDoCheck` method to give the component a chance to update itself. You can minimize the amount of work that is done in the `ngDoCheck` method, but as the number of directives and components in the application increases, the number of change events and the number of calls to the `ngDoCheck` method will increase, which can **drag down the performance of the application**.
+
 ![](https://i.imgur.com/v4HZM1W.png)
 ![](https://i.imgur.com/PbzikhF.png)
 ![](https://i.imgur.com/T216Wvj.png)
