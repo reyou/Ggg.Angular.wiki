@@ -85,6 +85,9 @@ Providers are to **make services and values known to DI** (dependency injection)
 #### Using the Factory Provider
 ![](https://i.imgur.com/SlIU8zL.png)
 
+### Using Factory (useFactory) with dependencies (deps)
+![](https://i.imgur.com/koqkqrV.png)
+
 #### Using the Existing Service Provider
 ![](https://i.imgur.com/cqozw7a.png)
 
