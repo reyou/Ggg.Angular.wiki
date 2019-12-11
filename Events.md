@@ -125,3 +125,6 @@ minlength attribute.
 **pattern.requiredPattern** This property returns the regular expression that has been specified using
 the pattern attribute.
 **pattern.actualValue** This property returns the contents of the element.
+
+### Register Message Handler
+![](https://i.imgur.com/qyxWQs9.png)
