@@ -6,9 +6,14 @@ properties that the directive has declared.
 This method is called when the value of an input property has changed and
 also just before the ngOnInit method is called.
 #### ngDoCheck 
-This method is called when Angular runs its change detection process so
-that directives have an opportunity to update any state that isn’t directly
-associated with an input property.
+A callback method that performs change-detection, invoked after the default change-detector runs. See `KeyValueDiffers` and `IterableDiffers` for implementing custom change checking for collections.
+
+This method is called when Angular runs its change detection process so that directives have an opportunity to update any state that isn’t directly associated with an input property.
+
+![](https://i.imgur.com/v4HZM1W.png)
+![](https://i.imgur.com/PbzikhF.png)
+![](https://i.imgur.com/T216Wvj.png)
+
 #### ngAfterContentInit 
 This method is called when the directive’s content has been initialized. 
 #### ngAfterContentChecked 
