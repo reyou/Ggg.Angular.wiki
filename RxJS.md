@@ -19,6 +19,7 @@ newObs.subscribe((x: any) => {
 ```
 ### Title:	javascript - How can I `await` on an Rx Observable? - Stack Overflow
   * Url:	https://stackoverflow.com/questions/34190375/how-can-i-await-on-an-rx-observable
-```
 
-```
+
+### Using a Custom Equality Checker (distinctUntilChanged)
+![](https://i.imgur.com/nxu6eJo.png)
