@@ -76,6 +76,9 @@ Providers are to **make services and values known to DI** (dependency injection)
 #### Resolving a Dependency with Multiple Objects
 ![](https://i.imgur.com/83bCljX.png)
 
+### Using InjectionToken with Subject and Observable
+https://i.imgur.com/KgfKPqt.png
+
 #### Using the Value Provider
 ![](https://i.imgur.com/ktOjwrq.png)
 
