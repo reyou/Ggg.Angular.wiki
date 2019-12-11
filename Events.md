@@ -128,3 +128,6 @@ the pattern attribute.
 
 ### Register Message Handler
 ![](https://i.imgur.com/qyxWQs9.png)
+
+### Using Subject instead of Message Handler
+![](https://i.imgur.com/Oks0bHo.png)
