@@ -23,3 +23,6 @@ newObs.subscribe((x: any) => {
 
 ### Using a Custom Equality Checker (distinctUntilChanged)
 ![](https://i.imgur.com/nxu6eJo.png)
+
+### Taking and Skipping Events (skipWhile and takeWhile)
+![](https://i.imgur.com/orJRXDY.png)
