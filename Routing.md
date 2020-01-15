@@ -130,3 +130,55 @@ let routing = RouterModule.forChild([
 **\angular-8-jwt-authentication-example\src\app\app.routing.ts**
 ![](https://i.imgur.com/ttyqYsw.png)
 
+#### Routes and ChildRoutes
+![](https://lh5.googleusercontent.com/qJXbgUKg0IzdAtq4XcOGXRbOUA-uUi26khs3D8ipitTF4h7_FdYSYvHorEiz_M9S7zd6X4QDCnYnmKHMlbdaJArn6r3CwKTTH0M1pFI)
+
+#### Router
+![](https://lh4.googleusercontent.com/oimS1QOjtjROWrV6uZyi01UZD-cybWsueEuiC4B8s4OhkdsMOTSao04DG8D5mt_oiwgiZaki8eVSzMfcfXAvC_I6-Sjbhpv1lNAUIcavJ7hgpZe1LHJZeFQ1qq2mJBj7FBCbVOw)
+
+#### RouterLink, RouterLinkActive and RouterLinkActiveOptions
+![](https://lh5.googleusercontent.com/T6EyeaxSYuj6i8AR1VzwnUXagGnFWWAqTQ_Q1FgT-sjKw6zEUDhC6ZThbF7hSvBGJpUV9Dc-AxdEerukeJHaViB53scjUpB75s_swpp8EC-fH1Uu4kZpEcgZcd7a8V_D6-Msuj4) 
+
+#### Applying the Resolver
+![](https://lh3.googleusercontent.com/FpVtVe9GhgeVaroUvfKqm_8FTZF3GKOdQ7eYrs8VisNbqTRdIhjvDnbj8zWTLbwyaeVVLN36oNQZ-PSjUMTgHerDiE2GOTuGyu142ZE)
+
+#### CanActivate
+![](https://lh6.googleusercontent.com/gRUqrGdeFNIol3s1M6mHG8dIz95OUNdHQrPDbMOBKTDjrfug-cUXuOBHpjCSJvQYeDpFUHAADUr1qHzd1ZPTKJpsEGM7FzYA_udIdJb-fVx-aJLpNjGSeYZKl_dPcW2idBPf4as)
+
+#### TermsGuard
+![](https://lh4.googleusercontent.com/GcM2jrOLc1pPmPpH6oYNFL0tnS8RUf294_5n5U35RbS2Mq4Sq9hhhYHvBmIRqtJqkVVigGr3V-nhuPD4inPxtguBt5VptYS0aiSVGIA)
+
+#### CanDeactivate Guard
+![](https://lh3.googleusercontent.com/xJPD7f99zwdslcoisfio4wmbr39W5OxzR9HvNOt5rpMGraRMUDa0LezoD7xoIQ7fjFijMIdQHY11Cj0sfLo0WCzpCltp6c1EEK5N4BCEuxyt-xWOUkpidEDVPV5ftbHEyoQAesA)
+
+#### Registration of the Guard
+![](https://lh3.googleusercontent.com/v2hWomEAdX33JSRUBo5YvXOKkw3RSrv5ZL5Q-10x3X8we-vWEhbBfQNDAcPdNHUc4XSupVkQ5BdKjr5BY8ewdi2fhGENG7rNfBP29io)
+
+## Dynamic Component Loading
+
+#### Registering in the Route
+![](https://lh6.googleusercontent.com/a0E8KHnESXfel2GGueQbB0aYwQNaYxyfwZc3Z72XekVKGsGUGkx7S8aJJLxOocUyJe5UKW5N3ETigWJ1W_TOpcOX0x3CbydmD3GYg-vZMUzgcn11Ow2HtfZF9FJqUA1wt7mhSFY)
+
+#### Ondemand Module
+![](https://lh3.googleusercontent.com/bdJ0BjlK-vQON37vTZtggsbTwkB7rcf273sqMqqjwvdXrk7GPzHOadZEO-n-f1CBazq6eK72g4XVpd5BNcK-H2FRGAFTa99chSt_AA)
+
+![](https://lh5.googleusercontent.com/DiROnsyc6NIIOZTe5mY67W1JK0Qfce_f3SUB-om2IZeem-Gyw4hAp_baKtTdSY2k6Stv70ydAlF3oLwsrzTzjzw3Xm4nQPboP-4tYy8xeHib-aSjG5g27TET8bTHIFBERv7-1iw)
+
+#### LoadGuard
+![](https://lh6.googleusercontent.com/l76-hVPTO25K6s0oYZMuCf3pfnm-ZtuA1phKB5ntklhwsWBgS_ZHHHi4GnuFLJvS2l50x1SRTUk8IAqBM2YfHHwF4ThYyh1O_ONSRQCvBoQWP8IfPIJ-BAbXFijOPLct9haUqfk)
+
+![](https://lh5.googleusercontent.com/yNFoD-lh70YPSM9kvJ_WGuGEiAKrOzels9xk7Ub4txHCvFFAfRJcu9G4ysWnSScSqt8MLSN2z6jH9komjhPcpgmYygCixUmbkS1vIg)
+
+![](https://lh5.googleusercontent.com/6SM4m3t72KvVzr7hmCHn-0TGpv7gzrWV9uCLPMs7MpnukqEp2tKDD6rM-DJE7Y_PsGU0V_yzd-W0Plp8dS7iJ5ebhhKnnRFP8aL6UkEho9RPlLrSFibMiuax3Spwk7T7L1vl8cM)
+
+![](https://lh4.googleusercontent.com/9ba8qvRVHDf1s1Fv6tlRWesWiAXVny59b06YhyEA7fvUpbsaS_3yN54gyb0M2IC5wHBG_1rV5-pvIub0iGEGArARpGyoNWiXMR_jZmIG1A2BFLgGVPZF8uPBuuosoBIi7gsnVfY)
+
+![](https://lh4.googleusercontent.com/59mQGmM4c8eTd3GfoIxElt3ZVOiqD2byZv2mqqdP0Poujz3-7cSo9rAoCRnDc-0Wad_F4iNp6K8U3K1EmkzUkhSuwu34Li7SYtaiKwM_Pquhn-kUrC2v5Ly-4rtwSPxqcQ3_JyU)
+
+### Targeting Named Outlets
+
+#### Ondemand.component.html
+![](https://lh6.googleusercontent.com/YywP85ndbEJd3yY8thOljwwy0gx0eeb8Ob1VgbbVw9KEepRnTQ8s0ZCbc-iitTpwMTRxmBhkZtwCfIIKGY3XMc8SPij_4_yXhwHKeKvNjq59DLoecPi9o7RZlyRKGOaLLV6jtBs)
+
+#### Ondemand.module.ts
+![](https://lh5.googleusercontent.com/EbL7Scostg3Kt8ej3HZFQYeLnvLxcAViAtK5CJ_IOp_VGFa6lcFgK5rmh1SmT-4dnN_R15-RWFltWhT2v1HT4YNhY2o1-A8nN1_Drc6omWCfmx1eiNgMFkgwvLJ-DSPdLOS3ZLQ)
