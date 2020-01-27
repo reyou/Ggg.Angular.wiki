@@ -1,3 +1,27 @@
+### RouterModule
+
+(alias) class RouterModule  
+import RouterModule  
+@usageNotes — RouterModule can be imported multiple times: once per lazily-loaded bundle. 
+Since the router deals with a global shared resource--location, **we cannot have more than one router service active**.
+That is why there are two ways to create the module: `RouterModule.forRoot` and `RouterModule.forChild`.
+
+1. forRoot creates a module that contains all the directives, the given routes, and the router service itself.
+1. forChild creates a module that contains all the directives and the given routes, but does not include the router service.
+
+![](https://lh5.googleusercontent.com/JRdzyHknlBnuGBGlW7C-qKZDubfTyfcPwqx_YWsWvdj2nex1lPs47uyB9dJ4zswx6DCsUhEYM7OvpKWJHWlqxMft1RJtRvD2eGxHDN0y6dl-EVHuFXgutwRvCrYVUQygPMjsFfo)
+
+### ActivatedRoute
+
+(alias) class ActivatedRoute  
+import ActivatedRoute  
+Provides access to information about a route associated with a component that is loaded in an outlet. Use to traverse the `RouterState` tree and extract information from nodes.
+```
+{@example router/activated-route/module.ts region="activated-route" header="activated-route.component.ts"}
+@publicApi
+```
+
+
 ### example
 
 **\SportsStore\src\app\app.module.ts**
