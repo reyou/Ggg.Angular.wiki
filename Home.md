@@ -1,3 +1,7 @@
+### BrowserModule
+
+![](https://lh5.googleusercontent.com/LOhJFZaTcSSJ-hv-LpQNk-Fk3SdV5yichxGptw8EN6lHFFV9k5BLHGqjffpVLL8pftYbzHgNS0ofy-SVx2cxUH_EfommEQsqhdRleyGk_ykPkfn-74t-A6Gu2k3cJo_PtrD1VzE)
+
 ### Angular CLI
 Url:	https://cli.angular.io/
 
