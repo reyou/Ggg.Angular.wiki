@@ -1,3 +1,6 @@
+* Title:	Ggg.Angular - Google Docs
+  * Url:	https://docs.google.com/document/d/1TusMLKiPFgfEbY9GcjI8ywoGLIvLOe3Qr6uZA-socpo/edit#heading=h.sfohl7ov3ikf
+
 ### BrowserModule
 
 ![](https://lh5.googleusercontent.com/LOhJFZaTcSSJ-hv-LpQNk-Fk3SdV5yichxGptw8EN6lHFFV9k5BLHGqjffpVLL8pftYbzHgNS0ofy-SVx2cxUH_EfommEQsqhdRleyGk_ykPkfn-74t-A6Gu2k3cJo_PtrD1VzE)
