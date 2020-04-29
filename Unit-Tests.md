@@ -1,8 +1,3 @@
-### Title:	angular - Testing error case with observables in services - Stack Overflow
-  * Url:	https://stackoverflow.com/questions/39960146/testing-error-case-with-observables-in-services
-
-![](https://i.imgur.com/5XmVX7u.png)
-
 # Angular Unit Testing
 ![](https://lh3.googleusercontent.com/wdgFUYcrTt9uSFqp-2P9u60iptW3y09r9fOKiC6lx5KvM1ShtUmqQMDigWDYJwu57hQ-LjZs82QuNAOuLvZ_VaTDqL-TybfIO5kuXHrbrUmokgokZDUzf8d7cGL_oLFFDmJUqvA)
 
